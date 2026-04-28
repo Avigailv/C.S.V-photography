@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C.S.V Photography | Professional Photographer</title>
+  <link rel="icon" type="image/png" href="Image/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo">
+        <a href="#hero">
+          <img src="Image/logo.png" alt="חנה שרה ון הנדל - צילום בוטיק">
+        </a>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#about">קצת עליי</a></li>
+          <li><a href="#services">שירותים</a></li>
+          <li><a href="#gallery">גלריה</a></li>
+          <li><a href="#contact">צור קשר</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>רגעים שיישארו לנצח</h1>
+    <p>תיעוד רגעים קטנים עם הרבה רגש ואהבה</p>
+    <a href="#contact" class="btn">ליצירת קשר > </a>
+  </section>
+
+  <section class="about" id="about">
+    <h2>קצת עליי</h2>
+    <p>
+      אני צלמת המתמחה בצילומי ילדים וניו בורן, עם אהבה גדולה ללכוד רגעים קטנים שהופכים לזיכרונות גדולים.</br>
+      עבורי, כל צילום הוא סיפור – סיפור של משפחה, של התחלה חדשה, של שמחה טבעית ואותנטית.
+    </p>
+    <p>
+      אני מאמינה בצילום רגוע, סבלני וקשוב, כזה שמאפשר לילדים להיות הם עצמם ולתינוקות להרגיש בנוח. <br>
+      במהלך הצילומים אני יוצרת אווירה נעימה ובטוחה, כדי שתוכלו ליהנות מהחוויה – לא רק מהתוצאה.
+    </p>
+    <p>
+      התוצאה היא תמונות נקיות, רכות ומרגשות, כאלה שתרצו לשמור ולהסתכל עליהן שוב ושוב לאורך השנים.
+    </p>
+  </section>
+
+  <section class="services" id="services">
+    <h2>מה אני מציעה</h2>
+    <div class="services-boxes">
+      <div class="service-item">
+        <h3>ניו בורן</h3>
+        <p>צילומים עדינים ומרגשים לתינוקות רכים, באווירה רגועה ובטוחה.</p>
+      </div>
+      <div class="service-item">
+        <h3>גיל שנה</h3>
+        <p>תיעוד חגיגי ומתוק של הרגעים הראשונים והמשמעותיים.</p>
+      </div>
+      <div class="service-item">
+        <h3>חלאקה</h3>
+        <p>צילום מרגש לאירוע מיוחד, עם דגש על אותנטיות ושמחה.</p>
+      </div>
+      <div class="service-item">
+        <h3>בת מצווה</h3>
+        <p class="custom-width">צילומים שמספרים סיפור אישי, עם סטייל ורגש.</p>
+      </div>
+      <div class="service-item">
+        <h3>משפחה</h3>
+        <p class="custom-width">רגעים טבעיים של חיבור, אהבה וחיוך – כמו שאתם באמת.</p>
+      </div>
+      <div class="service-item">
+        <h3 class="small-title">רגעי צמיחה והתרגשות:</h3>
+        <p> צילומים מיוחדים לילדים שמגיעים לציוני דרך משמעותיים.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- גלריה -->
+  <section class="gallery" id="gallery">
+    <h2 class="gallery-title">טעימה מהעבודות שלי</h2>
+    <div class="gallery-grid">
+      <img src="Image/HT9A9641 copy.jpg" alt="" onclick="openLightbox(this)">
+      <img src="Image/HT9A9250 copy.jpg" alt="" onclick="openLightbox(this)">
+      <img src="Image/HT9A0700-Recovered copy.jpg" alt="" onclick="openLightbox(this)">
+      <img src="Image/HT9A3626 copy 2.jpg" alt="" onclick="openLightbox(this)">
+      <img src="Image/HT9A4921 copy 2.jpg" alt="" onclick="openLightbox(this)">
+      <img src="Image/HT9A0131 copy 3.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+  </section>
+
+  <div id="lightbox" style="display: none;">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <img id="lightbox-img">
+    <span class="next">&#10095;</span>
+    <div id="image-counter"></div>
+  </div>
+
+  <section class="contact" id="contact">
+    <h2>דברו איתי</h2>
+    <p>אשמח לשמוע מכם ולתאם סשן צילומים:</p>
+
+    <a href="tel:0533165853" class="phone-link">
+      <svg class="phone-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path
+          d="M6.62 10.79a15.15 15.15 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.27c1.21.41 2.52.63 3.87.63a1 1 0 011 1V20a1 1 0 01-1 1A19 19 0 012 3a1 1 0 011-1h3.5a1 1 0 011 1c0 1.35.22 2.66.63 3.87a1 1 0 01-.27 1.11l-2.2 2.2z" />
+      </svg>
+      053-3165853
+    </a>
+  </section>
+
+  <footer>
+    <p>© כל הזכויות שמורות | חנה שרה ון הנדל | 2026</p>
+  </footer>
+
+  <div class="developer-credit">
+    נבנה על ידי <a href="mailto:avi605205@gmail.com">אביגיל קליין</a>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
